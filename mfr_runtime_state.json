@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-01T07:05:23.814706",
+  "saved_at": "2026-12-01T09:23:08.034451",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
@@ -30,9 +30,9 @@
         "paused_at": null,
         "heat_ready_at": {
           "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-01T08:05:23.813634"
+          "value": "2026-12-01T10:23:08.033392"
         },
-        "waiting_for_mfr_power_on": true,
+        "waiting_for_mfr_power_on": false,
         "first_measure_due_at": null,
         "targets": [
           1,
@@ -407,16 +407,33 @@
       "MEAS_450t_20261127082145_403",
       "OFF_CONFIRM_20261127_092801_450t",
       "OFF_CONFIRM_20261127_100249_100t",
-      "INSPECTION_ON_100t_20261127082341_505_20261127_082347_100t_20261127082341_505"
+      "INSPECTION_ON_100t_20261127082341_505_20261127_082347_100t_20261127082341_505",
+      "ON_100t_20261201070522_305_20261201_092125"
     ],
     "pending_power_off_due": null,
     "pending_power_off_context": null,
     "pending_measurement_required_before_finish": null,
     "pending_production_finish_confirmation": null,
     "pending_signboard_confirmation": null,
-    "pending_daily_inspection": null,
-    "mfr_power_is_on": false,
-    "mfr_power_on_confirmed_at": null,
+    "pending_daily_inspection": {
+      "id": "INSPECTION_ON_100t_20261201070522_305_20261201_092125_100t_20261201070522_305",
+      "power_on_at": {
+        "__mfr_runtime_type__": "datetime",
+        "value": "2026-12-01T09:23:08.033392"
+      },
+      "due_at": {
+        "__mfr_runtime_type__": "datetime",
+        "value": "2026-12-01T10:23:08.033392"
+      },
+      "machine": "100t",
+      "target_qty": 305,
+      "job_id": "100t_20261201070522"
+    },
+    "mfr_power_is_on": true,
+    "mfr_power_on_confirmed_at": {
+      "__mfr_runtime_type__": "datetime",
+      "value": "2026-12-01T09:23:08.033392"
+    },
     "mfr_power_state_version": 2,
     "last_selected_products": {
       "100t": "P05024J",
