@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-01T19:03:20.906237",
+  "saved_at": "2026-12-01T19:03:25.481086",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
@@ -426,7 +426,8 @@
       "ON_100t_20261201070522_610_20261201_155602",
       "MEAS_REMINDER_100t_20261201070522_610",
       "OFF_CONFIRM_20261201_174550_100t",
-      "ON_450t_20261201092316_251_20261201_185002"
+      "ON_450t_20261201092316_251_20261201_185002",
+      "OFF_CONFIRM_20261201_190319_450t"
     ],
     "pending_power_off_due": {
       "__mfr_runtime_type__": "datetime",
@@ -444,42 +445,12 @@
         "__mfr_runtime_type__": "datetime",
         "value": "2026-12-01T19:13:19.345182"
       },
-      "confirmation_acknowledged": false,
+      "confirmation_acknowledged": true,
       "off_recorded": false
     },
     "pending_measurement_required_before_finish": null,
     "pending_production_finish_confirmation": null,
-    "pending_signboard_confirmation": {
-      "mode": "off_and_signboard",
-      "id": "OFF_CONFIRM_20261201_190319_450t",
-      "due": {
-        "__mfr_runtime_type__": "datetime",
-        "value": "2026-12-01T19:03:19.345182"
-      },
-      "effective_off_at": {
-        "__mfr_runtime_type__": "datetime",
-        "value": "2026-12-01T19:13:19.345182"
-      },
-      "next_on_time": {
-        "__mfr_runtime_type__": "datetime",
-        "value": "2026-12-02T05:19:49.725182"
-      },
-      "off_context": {
-        "type": "measurement",
-        "machine": "450t",
-        "label": "中",
-        "completed_at": {
-          "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-01T19:03:19.345182"
-        },
-        "effective_off_at": {
-          "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-01T19:13:19.345182"
-        },
-        "confirmation_acknowledged": false,
-        "off_recorded": false
-      }
-    },
+    "pending_signboard_confirmation": null,
     "pending_daily_inspection": {
       "id": "INSPECTION_ON_450t_20261201092316_251_20261201_185002_450t_20261201092316_251",
       "power_on_at": {
