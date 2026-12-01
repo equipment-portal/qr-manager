@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-01T09:23:27.266541",
+  "saved_at": "2026-12-01T09:23:28.730417",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
@@ -453,25 +453,8 @@
       "INSPECTION_ON_100t_20261127082341_505_20261127_082347_100t_20261127082341_505",
       "ON_100t_20261201070522_305_20261201_092125"
     ],
-    "pending_power_off_due": {
-      "__mfr_runtime_type__": "datetime",
-      "value": "2026-12-01T09:23:27.266041"
-    },
-    "pending_power_off_context": {
-      "type": "measurement",
-      "machine": "450t",
-      "label": "始",
-      "completed_at": {
-        "__mfr_runtime_type__": "datetime",
-        "value": "2026-12-01T09:23:27.266041"
-      },
-      "effective_off_at": {
-        "__mfr_runtime_type__": "datetime",
-        "value": "2026-12-01T09:33:27.266041"
-      },
-      "confirmation_acknowledged": false,
-      "off_recorded": false
-    },
+    "pending_power_off_due": null,
+    "pending_power_off_context": null,
     "pending_measurement_required_before_finish": null,
     "pending_production_finish_confirmation": null,
     "pending_signboard_confirmation": null,
