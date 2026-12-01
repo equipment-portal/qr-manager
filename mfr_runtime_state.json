@@ -1,48 +1,37 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-02T07:08:11.918490",
+  "saved_at": "2026-12-02T07:08:26.731745",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
       "550t": null,
       "450t": {
-        "job_id": "450t_20261201092316",
+        "job_id": "450t_20261202070822",
         "product_name": "P04989J-M",
         "total_qty": 503,
         "cycle_time": 149.78,
         "measurement_count": 3,
-        "current_qty": 409,
+        "current_qty": 4,
         "last_update": {
           "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-02T02:50:35.428917"
+          "value": "2026-12-02T07:08:22.949916"
         },
         "production_started_at": {
           "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-01T09:23:16.970902"
+          "value": "2026-12-02T07:08:22.949916"
         },
-        "measurement_records": [
-          {
-            "target_qty": 1,
-            "label": "始",
-            "measured_at": "2026-12-01T09:23:27"
-          },
-          {
-            "target_qty": 251,
-            "label": "中",
-            "measured_at": "2026-12-01T19:03:19"
-          }
-        ],
+        "measurement_records": [],
         "production_segments": [],
         "active_segment_started_at": {
           "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-01T09:23:16.970902"
+          "value": "2026-12-02T07:08:22.949916"
         },
         "paused_at": null,
         "heat_ready_at": {
           "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-02T07:28:12.389664"
+          "value": "2026-12-02T08:08:26.730489"
         },
-        "waiting_for_mfr_power_on": false,
+        "waiting_for_mfr_power_on": true,
         "first_measure_due_at": null,
         "targets": [
           1,
@@ -50,8 +39,7 @@
           503
         ],
         "completed": [
-          1,
-          251
+          1
         ],
         "status": "Running"
       },
@@ -425,8 +413,7 @@
       "MEAS_REMINDER_100t_20261201070522_610",
       "OFF_CONFIRM_20261201_174550_100t",
       "OFF_CONFIRM_20261201_190319_450t",
-      "INSPECTION_ON_450t_20261201092316_251_20261201_185002_450t_20261201092316_251",
-      "ON_100t_20261202025056_503_20261202_042546"
+      "INSPECTION_ON_450t_20261201092316_251_20261201_185002_450t_20261201092316_251"
     ],
     "pending_power_off_due": null,
     "pending_power_off_context": null,
@@ -447,11 +434,8 @@
       "target_qty": 503,
       "job_id": "450t_20261201092316"
     },
-    "mfr_power_is_on": true,
-    "mfr_power_on_confirmed_at": {
-      "__mfr_runtime_type__": "datetime",
-      "value": "2026-12-02T06:28:12.389664"
-    },
+    "mfr_power_is_on": false,
+    "mfr_power_on_confirmed_at": null,
     "mfr_power_state_version": 2,
     "last_selected_products": {
       "100t": "LMC-M-105000",
