@@ -1,11 +1,48 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-03T04:23:37.672925",
+  "saved_at": "2026-12-03T06:52:13.900430",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
       "550t": null,
-      "450t": null,
+      "450t": {
+        "job_id": "450t_20261203065212",
+        "product_name": "P04989J-M",
+        "total_qty": 503,
+        "cycle_time": 149.78,
+        "measurement_count": 3,
+        "current_qty": 71,
+        "last_update": {
+          "__mfr_runtime_type__": "datetime",
+          "value": "2026-12-03T06:52:12.448134"
+        },
+        "production_started_at": {
+          "__mfr_runtime_type__": "datetime",
+          "value": "2026-12-03T06:52:12.448134"
+        },
+        "measurement_records": [],
+        "production_segments": [],
+        "active_segment_started_at": {
+          "__mfr_runtime_type__": "datetime",
+          "value": "2026-12-03T06:52:12.448134"
+        },
+        "paused_at": null,
+        "heat_ready_at": {
+          "__mfr_runtime_type__": "datetime",
+          "value": "2026-12-03T07:52:13.899312"
+        },
+        "waiting_for_mfr_power_on": true,
+        "first_measure_due_at": null,
+        "targets": [
+          1,
+          251,
+          503
+        ],
+        "completed": [
+          1
+        ],
+        "status": "Running"
+      },
       "100t": null
     },
     "last_inspection_date": null,
@@ -378,10 +415,8 @@
       "OFF_CONFIRM_20261201_190319_450t",
       "INSPECTION_ON_450t_20261201092316_251_20261201_185002_450t_20261201092316_251",
       "INSPECTION_ON_100t_20261202025056_503_20261202_042546_450t_20261201092316_503",
-      "ON_450t_20261202070822_251_20261202_162458",
       "MEAS_450t_20261202070822_251",
       "OFF_CONFIRM_20261202_172845_450t",
-      "ON_450t_20261202070822_503_20261203_025520",
       "MEAS_REMINDER_450t_20261202070822_503",
       "OFF_CONFIRM_20261203_041237_450t"
     ],
