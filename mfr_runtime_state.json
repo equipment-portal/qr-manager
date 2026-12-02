@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-02T17:28:45.481328",
+  "saved_at": "2026-12-02T17:28:49.388406",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
@@ -423,7 +423,8 @@
       "INSPECTION_ON_450t_20261201092316_251_20261201_185002_450t_20261201092316_251",
       "INSPECTION_ON_100t_20261202025056_503_20261202_042546_450t_20261201092316_503",
       "ON_450t_20261202070822_251_20261202_162458",
-      "MEAS_450t_20261202070822_251"
+      "MEAS_450t_20261202070822_251",
+      "OFF_CONFIRM_20261202_172845_450t"
     ],
     "pending_power_off_due": {
       "__mfr_runtime_type__": "datetime",
@@ -441,7 +442,7 @@
         "__mfr_runtime_type__": "datetime",
         "value": "2026-12-02T17:38:45.480672"
       },
-      "confirmation_acknowledged": false,
+      "confirmation_acknowledged": true,
       "off_recorded": false
     },
     "pending_measurement_required_before_finish": null,
