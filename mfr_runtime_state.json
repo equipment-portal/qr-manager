@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-03T13:22:58.632132",
+  "saved_at": "2026-12-03T14:24:07.712853",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
@@ -11,16 +11,22 @@
         "total_qty": 503,
         "cycle_time": 149.78,
         "measurement_count": 3,
-        "current_qty": 71,
+        "current_qty": 252,
         "last_update": {
           "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-03T06:52:12.448134"
+          "value": "2026-12-03T14:24:07.712228"
         },
         "production_started_at": {
           "__mfr_runtime_type__": "datetime",
           "value": "2026-12-03T06:52:12.448134"
         },
-        "measurement_records": [],
+        "measurement_records": [
+          {
+            "target_qty": 251,
+            "label": "中",
+            "measured_at": "2026-12-03T14:24:07"
+          }
+        ],
         "production_segments": [],
         "active_segment_started_at": {
           "__mfr_runtime_type__": "datetime",
@@ -39,7 +45,8 @@
           503
         ],
         "completed": [
-          1
+          1,
+          251
         ],
         "status": "Running"
       },
@@ -419,27 +426,32 @@
       "OFF_CONFIRM_20261202_172845_450t",
       "MEAS_REMINDER_450t_20261202070822_503",
       "OFF_CONFIRM_20261203_041237_450t",
-      "ON_450t_20261203065212_251_20261203_132132"
+      "ON_450t_20261203065212_251_20261203_132132",
+      "MEAS_450t_20261203065212_251"
     ],
-    "pending_power_off_due": null,
-    "pending_power_off_context": null,
+    "pending_power_off_due": {
+      "__mfr_runtime_type__": "datetime",
+      "value": "2026-12-03T14:24:07.712228"
+    },
+    "pending_power_off_context": {
+      "type": "measurement",
+      "machine": "450t",
+      "label": "中",
+      "completed_at": {
+        "__mfr_runtime_type__": "datetime",
+        "value": "2026-12-03T14:24:07.712228"
+      },
+      "effective_off_at": {
+        "__mfr_runtime_type__": "datetime",
+        "value": "2026-12-03T14:34:07.712228"
+      },
+      "confirmation_acknowledged": false,
+      "off_recorded": false
+    },
     "pending_measurement_required_before_finish": null,
     "pending_production_finish_confirmation": null,
     "pending_signboard_confirmation": null,
-    "pending_daily_inspection": {
-      "id": "INSPECTION_ON_450t_20261203065212_251_20261203_132132_450t_20261203065212_251",
-      "power_on_at": {
-        "__mfr_runtime_type__": "datetime",
-        "value": "2026-12-03T13:22:58.630712"
-      },
-      "due_at": {
-        "__mfr_runtime_type__": "datetime",
-        "value": "2026-12-03T14:22:58.630712"
-      },
-      "machine": "450t",
-      "target_qty": 251,
-      "job_id": "450t_20261203065212"
-    },
+    "pending_daily_inspection": null,
     "mfr_power_is_on": true,
     "mfr_power_on_confirmed_at": {
       "__mfr_runtime_type__": "datetime",
