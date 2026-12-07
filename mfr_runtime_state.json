@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-08T03:29:03.315827",
+  "saved_at": "2026-12-08T03:39:35.239369",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
@@ -406,7 +406,7 @@
         "value": "2026-12-08T03:38:57.829873"
       },
       "confirmation_acknowledged": true,
-      "off_recorded": false
+      "off_recorded": true
     },
     "pending_measurement_required_before_finish": null,
     "pending_production_finish_confirmation": null,
@@ -425,11 +425,8 @@
       "target_qty": 403,
       "job_id": "450t_20261208021957"
     },
-    "mfr_power_is_on": true,
-    "mfr_power_on_confirmed_at": {
-      "__mfr_runtime_type__": "datetime",
-      "value": "2026-12-08T02:20:03.846767"
-    },
+    "mfr_power_is_on": false,
+    "mfr_power_on_confirmed_at": null,
     "mfr_power_state_version": 2,
     "last_selected_products": {
       "100t": "LMC-M-105000",
