@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-10T06:19:23.599395",
+  "saved_at": "2026-12-10T06:19:25.267926",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
@@ -460,7 +460,37 @@
     },
     "pending_measurement_required_before_finish": null,
     "pending_production_finish_confirmation": null,
-    "pending_signboard_confirmation": null,
+    "pending_signboard_confirmation": {
+      "mode": "off_and_signboard",
+      "id": "OFF_CONFIRM_20261210_061923_450t",
+      "due": {
+        "__mfr_runtime_type__": "datetime",
+        "value": "2026-12-10T06:19:23.598807"
+      },
+      "effective_off_at": {
+        "__mfr_runtime_type__": "datetime",
+        "value": "2026-12-10T06:29:23.598807"
+      },
+      "next_on_time": {
+        "__mfr_runtime_type__": "datetime",
+        "value": "2026-12-10T15:20:41.298807"
+      },
+      "off_context": {
+        "type": "measurement",
+        "machine": "450t",
+        "label": "始",
+        "completed_at": {
+          "__mfr_runtime_type__": "datetime",
+          "value": "2026-12-10T06:19:23.598807"
+        },
+        "effective_off_at": {
+          "__mfr_runtime_type__": "datetime",
+          "value": "2026-12-10T06:29:23.598807"
+        },
+        "confirmation_acknowledged": false,
+        "off_recorded": false
+      }
+    },
     "pending_daily_inspection": {
       "id": "INSPECTION_ON_450t_20261210055427_1_20261210_055432_450t_20261210055427_1",
       "power_on_at": {
