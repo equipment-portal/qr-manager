@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-10T00:33:01.360291",
+  "saved_at": "2026-12-10T00:33:06.798562",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
@@ -434,16 +434,33 @@
       "ON_450t_20261209041433_503_20261209_075324",
       "MEAS_450t_20261209090157_1",
       "OFF_CONFIRM_20261209_092146_450t",
-      "INSPECTION_ON_450t_20261209041433_503_20261209_075324_450t_20261209041433_503"
+      "INSPECTION_ON_450t_20261209041433_503_20261209_075324_450t_20261209041433_503",
+      "ON_450t_20261209090157_251_20261209_183033"
     ],
     "pending_power_off_due": null,
     "pending_power_off_context": null,
     "pending_measurement_required_before_finish": null,
     "pending_production_finish_confirmation": null,
     "pending_signboard_confirmation": null,
-    "pending_daily_inspection": null,
-    "mfr_power_is_on": false,
-    "mfr_power_on_confirmed_at": null,
+    "pending_daily_inspection": {
+      "id": "INSPECTION_ON_450t_20261209090157_251_20261209_183033_450t_20261209090157_251",
+      "power_on_at": {
+        "__mfr_runtime_type__": "datetime",
+        "value": "2026-12-10T00:33:06.797624"
+      },
+      "due_at": {
+        "__mfr_runtime_type__": "datetime",
+        "value": "2026-12-09T19:30:33.744234"
+      },
+      "machine": "450t",
+      "target_qty": 251,
+      "job_id": "450t_20261209090157"
+    },
+    "mfr_power_is_on": true,
+    "mfr_power_on_confirmed_at": {
+      "__mfr_runtime_type__": "datetime",
+      "value": "2026-12-10T00:33:06.797624"
+    },
     "mfr_power_state_version": 2,
     "last_selected_products": {
       "100t": "LMC-M-105000",
