@@ -1,46 +1,10 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-21T00:02:13.613055",
+  "saved_at": "2026-12-21T01:22:18.218292",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
-      "550t": {
-        "job_id": "550t_20261220201427",
-        "product_name": "P06216J",
-        "total_qty": 61,
-        "cycle_time": 422.66,
-        "measurement_count": 2,
-        "current_qty": 37,
-        "last_update": {
-          "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-20T22:06:48.400110"
-        },
-        "production_started_at": {
-          "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-20T20:14:27.934432"
-        },
-        "measurement_records": [],
-        "production_segments": [],
-        "active_segment_started_at": {
-          "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-20T20:14:27.934432"
-        },
-        "paused_at": null,
-        "heat_ready_at": {
-          "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-21T01:02:13.611345"
-        },
-        "waiting_for_mfr_power_on": false,
-        "first_measure_due_at": null,
-        "targets": [
-          1,
-          61
-        ],
-        "completed": [
-          1
-        ],
-        "status": "Running"
-      },
+      "550t": null,
       "450t": {
         "job_id": "450t_20261220192337",
         "product_name": "LMC-M-105005",
@@ -515,8 +479,25 @@
       "OFF_CONFIRM_20261218_024935_450t",
       "ON_550t_20261220201427_61_20261220_235552"
     ],
-    "pending_power_off_due": null,
-    "pending_power_off_context": null,
+    "pending_power_off_due": {
+      "__mfr_runtime_type__": "datetime",
+      "value": "2026-12-21T01:22:18.217379"
+    },
+    "pending_power_off_context": {
+      "type": "measurement",
+      "machine": "550t",
+      "label": "終",
+      "completed_at": {
+        "__mfr_runtime_type__": "datetime",
+        "value": "2026-12-21T01:22:18.217379"
+      },
+      "effective_off_at": {
+        "__mfr_runtime_type__": "datetime",
+        "value": "2026-12-21T01:32:18.217379"
+      },
+      "confirmation_acknowledged": false,
+      "off_recorded": false
+    },
     "pending_measurement_required_before_finish": null,
     "pending_production_finish_confirmation": null,
     "pending_signboard_confirmation": null,
