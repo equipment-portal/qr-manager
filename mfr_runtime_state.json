@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-20T22:06:48.400561",
+  "saved_at": "2026-12-20T22:07:46.528220",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
@@ -85,10 +85,10 @@
         "total_qty": 503,
         "cycle_time": 93.53,
         "measurement_count": 3,
-        "current_qty": 315,
+        "current_qty": 395,
         "last_update": {
           "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-20T19:56:59.577472"
+          "value": "2026-12-20T22:07:46.527758"
         },
         "production_started_at": {
           "__mfr_runtime_type__": "datetime",
