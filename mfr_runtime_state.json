@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-21T02:18:08.787347",
+  "saved_at": "2026-12-21T02:18:12.156478",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
@@ -43,45 +43,7 @@
         ],
         "status": "Running"
       },
-      "100t": {
-        "job_id": "100t_20261220195659",
-        "product_name": "LMC-M-105003",
-        "total_qty": 503,
-        "cycle_time": 93.53,
-        "measurement_count": 3,
-        "current_qty": 395,
-        "last_update": {
-          "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-20T22:07:46.527758"
-        },
-        "production_started_at": {
-          "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-20T19:56:59.577472"
-        },
-        "measurement_records": [],
-        "production_segments": [],
-        "active_segment_started_at": {
-          "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-20T19:56:59.577472"
-        },
-        "paused_at": null,
-        "heat_ready_at": {
-          "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-21T01:02:13.611345"
-        },
-        "waiting_for_mfr_power_on": false,
-        "first_measure_due_at": null,
-        "targets": [
-          1,
-          251,
-          503
-        ],
-        "completed": [
-          1,
-          251
-        ],
-        "status": "Running"
-      }
+      "100t": null
     },
     "last_inspection_date": null,
     "acknowledged_alerts": [
@@ -481,11 +443,58 @@
       "OFF_CONFIRM_20261221_012218_550t",
       "ON_100t_20261220195659_503_20261221_000213"
     ],
-    "pending_power_off_due": null,
-    "pending_power_off_context": null,
+    "pending_power_off_due": {
+      "__mfr_runtime_type__": "datetime",
+      "value": "2026-12-21T02:18:12.069855"
+    },
+    "pending_power_off_context": {
+      "type": "measurement",
+      "machine": "100t",
+      "label": "終",
+      "completed_at": {
+        "__mfr_runtime_type__": "datetime",
+        "value": "2026-12-21T02:18:12.069855"
+      },
+      "effective_off_at": {
+        "__mfr_runtime_type__": "datetime",
+        "value": "2026-12-21T02:28:12.069855"
+      },
+      "confirmation_acknowledged": false,
+      "off_recorded": false
+    },
     "pending_measurement_required_before_finish": null,
     "pending_production_finish_confirmation": null,
-    "pending_signboard_confirmation": null,
+    "pending_signboard_confirmation": {
+      "mode": "off_and_signboard",
+      "id": "OFF_CONFIRM_20261221_021812_100t",
+      "due": {
+        "__mfr_runtime_type__": "datetime",
+        "value": "2026-12-21T02:18:12.069855"
+      },
+      "effective_off_at": {
+        "__mfr_runtime_type__": "datetime",
+        "value": "2026-12-21T02:28:12.069855"
+      },
+      "next_on_time": {
+        "__mfr_runtime_type__": "datetime",
+        "value": "2026-12-21T04:54:36.303658"
+      },
+      "off_context": {
+        "type": "measurement",
+        "machine": "100t",
+        "label": "終",
+        "completed_at": {
+          "__mfr_runtime_type__": "datetime",
+          "value": "2026-12-21T02:18:12.069855"
+        },
+        "effective_off_at": {
+          "__mfr_runtime_type__": "datetime",
+          "value": "2026-12-21T02:28:12.069855"
+        },
+        "confirmation_acknowledged": false,
+        "off_recorded": false
+      }
+    },
     "pending_daily_inspection": {
       "id": "INSPECTION_ON_100t_20261220195659_503_20261221_000213_100t_20261220195659_503",
       "power_on_at": {
