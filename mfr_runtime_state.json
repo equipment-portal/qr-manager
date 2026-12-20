@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-20T19:57:01.743094",
+  "saved_at": "2026-12-20T19:57:31.504084",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
@@ -8,13 +8,13 @@
       "450t": {
         "job_id": "450t_20261220192337",
         "product_name": "LMC-M-105005",
-        "total_qty": 403,
+        "total_qty": 505,
         "cycle_time": 151.8,
         "measurement_count": 3,
-        "current_qty": 3,
+        "current_qty": 16,
         "last_update": {
           "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-20T19:23:37.403542"
+          "value": "2026-12-20T19:57:31.503658"
         },
         "production_started_at": {
           "__mfr_runtime_type__": "datetime",
@@ -35,8 +35,8 @@
         "first_measure_due_at": null,
         "targets": [
           1,
-          201,
-          403
+          252,
+          505
         ],
         "completed": [
           1
