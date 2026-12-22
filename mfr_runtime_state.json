@@ -1,46 +1,10 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-22T19:35:02.695722",
+  "saved_at": "2026-12-22T20:46:23.567715",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
-      "550t": {
-        "job_id": "550t_20261222193440",
-        "product_name": "P06216J",
-        "total_qty": 60,
-        "cycle_time": 422.66,
-        "measurement_count": 2,
-        "current_qty": 54,
-        "last_update": {
-          "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-22T19:35:02.695179"
-        },
-        "production_started_at": {
-          "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-22T19:34:40.051145"
-        },
-        "measurement_records": [],
-        "production_segments": [],
-        "active_segment_started_at": {
-          "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-22T19:34:40.051145"
-        },
-        "paused_at": null,
-        "heat_ready_at": {
-          "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-22T20:34:45.885691"
-        },
-        "waiting_for_mfr_power_on": false,
-        "first_measure_due_at": null,
-        "targets": [
-          1,
-          60
-        ],
-        "completed": [
-          1
-        ],
-        "status": "Running"
-      },
+      "550t": null,
       "450t": {
         "job_id": "450t_20261222193355",
         "product_name": "LMC-M-105005",
@@ -480,8 +444,25 @@
       "INSPECTION_ON_100t_20261220195659_503_20261221_000213_100t_20261220195659_503",
       "ON_550t_20261222193440_61_20261222_193441"
     ],
-    "pending_power_off_due": null,
-    "pending_power_off_context": null,
+    "pending_power_off_due": {
+      "__mfr_runtime_type__": "datetime",
+      "value": "2026-12-22T20:46:23.566601"
+    },
+    "pending_power_off_context": {
+      "type": "measurement",
+      "machine": "550t",
+      "label": "終",
+      "completed_at": {
+        "__mfr_runtime_type__": "datetime",
+        "value": "2026-12-22T20:46:23.566601"
+      },
+      "effective_off_at": {
+        "__mfr_runtime_type__": "datetime",
+        "value": "2026-12-22T20:56:23.566601"
+      },
+      "confirmation_acknowledged": false,
+      "off_recorded": false
+    },
     "pending_measurement_required_before_finish": null,
     "pending_production_finish_confirmation": null,
     "pending_signboard_confirmation": null,
