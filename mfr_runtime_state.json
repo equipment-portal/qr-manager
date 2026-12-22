@@ -1,11 +1,48 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-21T17:15:41.897684",
+  "saved_at": "2026-12-22T19:33:58.285926",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
       "550t": null,
-      "450t": null,
+      "450t": {
+        "job_id": "450t_20261222193355",
+        "product_name": "LMC-M-105005",
+        "total_qty": 403,
+        "cycle_time": 151.8,
+        "measurement_count": 3,
+        "current_qty": 132,
+        "last_update": {
+          "__mfr_runtime_type__": "datetime",
+          "value": "2026-12-22T19:33:55.153549"
+        },
+        "production_started_at": {
+          "__mfr_runtime_type__": "datetime",
+          "value": "2026-12-22T19:33:55.153549"
+        },
+        "measurement_records": [],
+        "production_segments": [],
+        "active_segment_started_at": {
+          "__mfr_runtime_type__": "datetime",
+          "value": "2026-12-22T19:33:55.153549"
+        },
+        "paused_at": null,
+        "heat_ready_at": {
+          "__mfr_runtime_type__": "datetime",
+          "value": "2026-12-22T20:33:58.284968"
+        },
+        "waiting_for_mfr_power_on": true,
+        "first_measure_due_at": null,
+        "targets": [
+          1,
+          201,
+          403
+        ],
+        "completed": [
+          1
+        ],
+        "status": "Running"
+      },
       "100t": null
     },
     "last_inspection_date": null,
@@ -402,9 +439,7 @@
       "OFF_CONFIRM_20261217_162300_450t",
       "MEAS_450t_20261217110609_503",
       "OFF_CONFIRM_20261218_024935_450t",
-      "ON_550t_20261220201427_61_20261220_235552",
       "OFF_CONFIRM_20261221_012218_550t",
-      "ON_100t_20261220195659_503_20261221_000213",
       "OFF_CONFIRM_20261221_021812_100t",
       "INSPECTION_ON_100t_20261220195659_503_20261221_000213_100t_20261220195659_503"
     ],
