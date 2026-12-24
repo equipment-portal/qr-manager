@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-25T05:59:21.838147",
+  "saved_at": "2026-12-25T05:59:37.127295",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
@@ -53,12 +53,12 @@
         "job_id": "100t_20261225055919",
         "product_name": "LMC-M-105003",
         "total_qty": 503,
-        "cycle_time": 93.53,
+        "cycle_time": 95.94,
         "measurement_count": 3,
         "current_qty": 44,
         "last_update": {
           "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-25T05:59:19.932489"
+          "value": "2026-12-25T05:59:37.125626"
         },
         "production_started_at": {
           "__mfr_runtime_type__": "datetime",
