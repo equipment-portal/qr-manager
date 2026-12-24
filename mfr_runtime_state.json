@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-25T00:36:38.697146",
+  "saved_at": "2026-12-25T05:59:21.838147",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
@@ -35,7 +35,7 @@
         "paused_at": null,
         "heat_ready_at": {
           "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-25T01:25:58.931467"
+          "value": "2026-12-25T06:59:21.836990"
         },
         "waiting_for_mfr_power_on": true,
         "first_measure_due_at": null,
@@ -49,7 +49,44 @@
         ],
         "status": "Running"
       },
-      "100t": null
+      "100t": {
+        "job_id": "100t_20261225055919",
+        "product_name": "LMC-M-105003",
+        "total_qty": 503,
+        "cycle_time": 93.53,
+        "measurement_count": 3,
+        "current_qty": 44,
+        "last_update": {
+          "__mfr_runtime_type__": "datetime",
+          "value": "2026-12-25T05:59:19.932489"
+        },
+        "production_started_at": {
+          "__mfr_runtime_type__": "datetime",
+          "value": "2026-12-25T05:59:19.932489"
+        },
+        "measurement_records": [],
+        "production_segments": [],
+        "active_segment_started_at": {
+          "__mfr_runtime_type__": "datetime",
+          "value": "2026-12-25T05:59:19.932489"
+        },
+        "paused_at": null,
+        "heat_ready_at": {
+          "__mfr_runtime_type__": "datetime",
+          "value": "2026-12-25T06:59:21.836990"
+        },
+        "waiting_for_mfr_power_on": true,
+        "first_measure_due_at": null,
+        "targets": [
+          1,
+          251,
+          503
+        ],
+        "completed": [
+          1
+        ],
+        "status": "Running"
+      }
     },
     "last_inspection_date": null,
     "acknowledged_alerts": [
