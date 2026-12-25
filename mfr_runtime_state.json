@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-25T13:14:37.606711",
+  "saved_at": "2026-12-25T13:14:39.096283",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
@@ -514,25 +514,8 @@
       "MEAS_REMINDER_100t_20261225055919_252",
       "OFF_CONFIRM_20261225_130402_100t"
     ],
-    "pending_power_off_due": {
-      "__mfr_runtime_type__": "datetime",
-      "value": "2026-12-25T13:04:02.143288"
-    },
-    "pending_power_off_context": {
-      "type": "measurement",
-      "machine": "100t",
-      "label": "中",
-      "completed_at": {
-        "__mfr_runtime_type__": "datetime",
-        "value": "2026-12-25T13:04:02.143288"
-      },
-      "effective_off_at": {
-        "__mfr_runtime_type__": "datetime",
-        "value": "2026-12-25T13:14:02.143288"
-      },
-      "confirmation_acknowledged": true,
-      "off_recorded": true
-    },
+    "pending_power_off_due": null,
+    "pending_power_off_context": null,
     "pending_measurement_required_before_finish": null,
     "pending_production_finish_confirmation": null,
     "pending_signboard_confirmation": null,
