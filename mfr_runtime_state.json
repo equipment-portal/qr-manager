@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-25T12:48:01.645241",
+  "saved_at": "2026-12-25T12:48:09.226221",
   "app_version": "1.6.50",
   "state": {
     "jobs": {
@@ -501,7 +501,8 @@
       "INSPECTION_ON_450t_20261222193355_403_20261223_060036_450t_20261222193355_403",
       "OFF_CONFIRM_20261225_002604_450t",
       "ON_450t_20261225002557_251_20261225_100355",
-      "MEAS_REMINDER_450t_20261225002557_251"
+      "MEAS_REMINDER_450t_20261225002557_251",
+      "OFF_CONFIRM_20261225_124759_450t"
     ],
     "pending_power_off_due": {
       "__mfr_runtime_type__": "datetime",
@@ -519,42 +520,12 @@
         "__mfr_runtime_type__": "datetime",
         "value": "2026-12-25T12:57:59.850830"
       },
-      "confirmation_acknowledged": false,
+      "confirmation_acknowledged": true,
       "off_recorded": false
     },
     "pending_measurement_required_before_finish": null,
     "pending_production_finish_confirmation": null,
-    "pending_signboard_confirmation": {
-      "mode": "off_and_signboard",
-      "id": "OFF_CONFIRM_20261225_124759_450t",
-      "due": {
-        "__mfr_runtime_type__": "datetime",
-        "value": "2026-12-25T12:47:59.850830"
-      },
-      "effective_off_at": {
-        "__mfr_runtime_type__": "datetime",
-        "value": "2026-12-25T12:57:59.850830"
-      },
-      "next_on_time": {
-        "__mfr_runtime_type__": "datetime",
-        "value": "2026-12-25T17:17:42.041616"
-      },
-      "off_context": {
-        "type": "measurement",
-        "machine": "450t",
-        "label": "中",
-        "completed_at": {
-          "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-25T12:47:59.850830"
-        },
-        "effective_off_at": {
-          "__mfr_runtime_type__": "datetime",
-          "value": "2026-12-25T12:57:59.850830"
-        },
-        "confirmation_acknowledged": false,
-        "off_recorded": false
-      }
-    },
+    "pending_signboard_confirmation": null,
     "pending_daily_inspection": null,
     "mfr_power_is_on": true,
     "mfr_power_on_confirmed_at": {
